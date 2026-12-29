@@ -41,8 +41,8 @@ Before 1.0, only the latest release receives security fixes.
 
 | Version | Supported |
 |---|---|
-| 0.2.x | Yes |
-| < 0.2 | No |
+| [Latest release](https://github.com/authzenenforcer/authzen-enforcer/releases/latest) | Yes |
+| Older releases | No |
 
 ## Scope
 
