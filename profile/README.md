@@ -13,10 +13,11 @@
   <a href="https://github.com/authzenenforcer/authzen-enforcer/actions/workflows/ci.yml"><img src="https://github.com/authzenenforcer/authzen-enforcer/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
 </p>
 
-Your application asks a Policy Decision Point (PDP) such as Keycloak, Cerbos or Topaz whether a
-caller may perform an action on a resource, and enforces the answer. authzen-enforcer is that
-enforcing side: a zero-dependency client for Java 17+ and a Spring Boot 4 starter for Spring MVC
-and Spring WebFlux (preview), fail-closed by default.
+Your application asks a Policy Decision Point (PDP) such as Keycloak, Cerbos or Open Policy Agent
+(with an AuthZEN plugin) whether a caller may perform an action on a resource, and enforces the
+answer. authzen-enforcer is that enforcing side: a zero-dependency client for Java 17+, a Spring
+Boot 4 starter for Spring MVC and Spring WebFlux (preview) and a Quarkus 4 extension
+(experimental), fail-closed by default.
 
 ```java
 @CheckPermission                     // read on {type: "documents", id: <id>}, asked of the PDP
@@ -33,7 +34,8 @@ authzen:
 | Repository | |
 |---|---|
 | [authzen-enforcer](https://github.com/authzenenforcer/authzen-enforcer) | The SDK: core client, Spring Boot starter, Micrometer and OpenTelemetry modules, [docs](https://github.com/authzenenforcer/authzen-enforcer/tree/main/docs) |
-| [authzen-enforcer-examples](https://github.com/authzenenforcer/authzen-enforcer-examples) | Runnable examples against a containerized Keycloak PDP: plain Java, Spring MVC and Spring WebFlux, with metrics through Micrometer and traces through OpenTelemetry |
+| [quarkus-authzen-enforcer](https://github.com/quarkiverse/quarkus-authzen-enforcer) | The Quarkus extension, developed in the Quarkiverse, [docs](https://docs.quarkiverse.io/quarkus-authzen-enforcer/dev/) |
+| [authzen-enforcer-examples](https://github.com/authzenenforcer/authzen-enforcer-examples) | Runnable examples: plain Java, Spring MVC, Spring WebFlux and Quarkus, with Keycloak or Cerbos as the PDP, metrics and traces |
 
 **Get involved:** ask in [Discussions](https://github.com/authzenenforcer/authzen-enforcer/discussions),
 pick a [good first issue](https://github.com/search?q=org%3Aauthzenenforcer+label%3A%22good+first+issue%22+is%3Aopen&type=issues),
